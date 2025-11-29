@@ -1,0 +1,15 @@
+.container {
+  display: flex;
+  justify-content: flex-start;
+  margin: 2rem;
+}
+
+.search-bar {
+  width: 33.33%;
+  padding: 0.5rem;
+  transition: width 0.3s ease-in-out;
+}
+
+.search-bar:focus {
+  width: 100%;
+}
