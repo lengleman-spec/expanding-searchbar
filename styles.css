@@ -8,8 +8,19 @@
   width: 33.33%;
   padding: 0.5rem;
   transition: width 0.3s ease-in-out;
+  border: 3px solid gray;
+  border-radius: 4px;
+  /* Outline removes the default outline border so that only the blue border shows on focus */
+  outline: none;
 }
 
 .search-bar:focus {
   width: 100%;
+  border-color: rgb(17, 17, 131);
+}
+
+/* ::placeholder is used to target element when it's in its focused state (being clicked on/in.
+Opacity makes the placeholder text 'disappear'." */
+input:focus::placeholder {
+  opacity: 0;
 }
