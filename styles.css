@@ -7,7 +7,7 @@
 .search-bar {
   width: 33.33%;
   padding: 0.5rem;
-  transition: width 0.3s ease-in-out;
+  transition: 0.3s ease-in-out;
   border: 3px solid gray;
   border-radius: 4px;
   /* Outline removes the default outline border so that only the blue border shows on focus */
@@ -17,6 +17,10 @@
 .search-bar:focus {
   width: 100%;
   border-color: rgb(17, 17, 131);
+}
+
+.search-bar::placeholder {
+  font-weight: 200;
 }
 
 /* ::placeholder is used to target element when it's in its focused state (being clicked on/in.
